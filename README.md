@@ -6,7 +6,7 @@ I work at the intersection of urban mobility, public transport, metro and rail s
 
 I have nearly two decades of professional experience and have studied and visited 40+ metro systems in 22 countries across four continents. I hold a Master's degree in Urban Planning and I am a PhD(c) in Territory, Space and Society at Universidad de Chile, researching mobility and transport systems.
 
-[Website](https://ariellopez.cl) · [Articles](https://blog.ariellopez.cl) · [LinkedIn](https://www.linkedin.com/in/arielopez/) · [Twitter](https://x.com/arieIIopez) · [ResearchGate](https://www.researchgate.net/profile/Ariel-Lopez-4) · [GitHub](https://github.com/arieIIopez) · [Email](mailto:ariellopez@ug.uchile.cl)
+[Website](https://ariellopez.cl) · [Articles](https://blog.ariellopez.cl) · [LinkedIn](https://www.linkedin.com/in/arielopez/) · [Twitter](https://x.com/arieIIopez) · [ResearchGate](https://www.researchgate.net/profile/Ariel-Lopez-4) · [ORCID](https://orcid.org/0009-0000-9335-2731) · [Web of Science](https://www.webofscience.com/wos/author/record/IAQ-0779-2023?SID=USW2EC0F2A2U0xdfmbdD9EbvWWoGN) · [GitHub](https://github.com/arieIIopez) · [Email](mailto:ariellopez@ug.uchile.cl)
 
 ## Current focus
 
