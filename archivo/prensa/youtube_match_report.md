@@ -2,11 +2,11 @@
 
 Playlist: https://www.youtube.com/playlist?list=PLAzCbyGKyDPBSXrZb5NctMaQwpZPmpUMG
 
-- Videos enumerados: **105**
+- Videos enumerados: **109**
 - Mapeos curados versionados: **37**
 - Enlaces incorporados automáticamente por similitud: **0**
 - Coincidencias para revisión: **35**
-- Videos sin coincidencia suficiente: **33**
+- Videos sin coincidencia suficiente: **37**
 
 El cruce combina mapeos curados y coincidencia conservadora. Los enlaces originales de medios nunca son reemplazados por YouTube.
 
@@ -14,6 +14,7 @@ El cruce combina mapeos curados y coincidencia conservadora. Los enlaces origina
 
 | Video | Fecha YouTube | Fecha prensa | Medio | Registro | Score |
 |---|---|---|---|---|---:|
+| [Entrevista en Radio Pauta respecto a los desafíos ante el creciente uso de scooters en Santiago](https://www.youtube.com/watch?v=_Y-C4mD8yJA) | — | 2024-07-31 | Radio Pauta | Una ley ambigua y falta de educación vial: los desafíos ante el creciente uso de scooters en Santiago | curado |
 | [T3 Cap. 5: Ariel López: El desafío de una movilidad inteligente](https://www.youtube.com/watch?v=qiSEBsXfSZM) | — | 2026-06-23 | Experiencia Tech | El desafío de una movilidad inteligente | curado |
 | [¿Ha bajado la frecuencia de las micros? Entrevista en Turno](https://www.youtube.com/watch?v=ZaK4vA_PBaU) | — | 2026-06-03 | Turno | ¿Ha bajado la frecuencia de las micros? | curado |
 | [Multas de hasta 100 veces el monto evadido se aplicarán en el transporte público](https://www.youtube.com/watch?v=hVc75yWFvW8) | — | 2026-05-31 | Chilevisión | Evasiones: Contraloría aprueba duras sanciones | curado |
@@ -50,7 +51,6 @@ El cruce combina mapeos curados y coincidencia conservadora. Los enlaces origina
 | [Entrevista en Canal 13 por filtraciones de agua en Autopista Vespucio Oriente](https://www.youtube.com/watch?v=Ok277EqeA64) | — | 2023-09-28 | Canal 13 | Filtraciones en Autopista Vespucio Oriente | curado |
 | [Entrevista por mal estado del pavimento](https://www.youtube.com/watch?v=57tCgT5581w) | — | 2023-09-13 | Chilevisión | Por mal estado de las vías, motoristas en riesgo | curado |
 | [Entrevista por disparos contra Metrotren Nos](https://www.youtube.com/watch?v=x3vWbpOWQ18) | — | 2023-09-11 | Chilevisión | Mujer herida tras disparo a Metrotren Nos | curado |
-| [Entrevista en Radio Pauta respecto a los desafíos ante el creciente uso de scooters en Santiago](https://www.youtube.com/watch?v=_Y-C4mD8yJA) | — | 2024-07-31 | Radio Pauta | Una ley ambigua y falta de educación vial: los desafíos ante el creciente uso de scooters en Santiago | curado |
 
 ## Coincidencias automáticas incorporadas
 
@@ -102,7 +102,11 @@ El cruce combina mapeos curados y coincidencia conservadora. Los enlaces origina
 
 | Video | Fecha YouTube | Mejor fecha | Mejor medio | Mejor registro | Score |
 |---|---|---|---|---|---:|
-| [](https://www.youtube.com/watch?v=9Nw_F5IfDGM) | — | 2026-09-23 | Chilevisión | Lanzan plan piloto de agentes anti evasión | 0.000 |
+| [Contraloría toma razón del nuevo reglamento de uber](https://www.youtube.com/watch?v=IeRxzE1jeuM) | — | 2026-04-27 | Radio T13C | Nivelar para abajo: el nuevo reglamento de Ley Uber | 0.634 |
+| [Nuevo reglamento de uber: autos más viejos, más chicos y menos potentes](https://www.youtube.com/watch?v=Dbp18dqRPKo) | — | 2022-05-01 | El Mercurio | Encuesta revela empeoramiento de la percepción ciudadana sobre las ciclovías y el transporte público | 0.473 |
+| [Otra vez Metro, nueva falla cerró 8 estaciones](https://www.youtube.com/watch?v=CDwBx-yb-ak) | — | 2026-05-12 | Meganoticias | Récord de fallas en estaciones de Metro | 0.548 |
+| [Integración tarifaria del Teleférico bicentenario](https://www.youtube.com/watch?v=kQDKh0Xu2jM) | — | 2021-11-09 | LUN | Ciclovía de Lyon tendrá sólo un sentido | 0.455 |
+| [Nuevas exigencias para ciclistas en el cerro San Cristóbal](https://www.youtube.com/watch?v=H9h9ITDGY6o) | — | 2022-09-29 | LUN | Detectan los puntos donde más costalazos se dan los ciclistas en el Cerro San Cristóbal | 0.648 |
 | [49 años de vida cumplió la restricción vehícular](https://www.youtube.com/watch?v=4jfDA6tlSKY) | — | 2020-04-25 | El Mercurio | Paseo Bandera, convertido en estacionamiento irregular | 0.495 |
 | [Car fire at Santa Isabel Metro station: Affected train is 50 years old](https://www.youtube.com/watch?v=MRthnyOPgw0) | — | 2020-11-03 | La Tercera | Aumenta número de ciclistas fallecidos en accidentes de tránsito en pandemia | 0.441 |
 | [Accidentes en scooter aumentaron un 84%](https://www.youtube.com/watch?v=Sr1Buww2saY) | — | 2025-04-04 | Chilevisión | Ascensores de Metro sin servicio hace un año | 0.488 |
@@ -138,10 +142,9 @@ El cruce combina mapeos curados y coincidencia conservadora. Los enlaces origina
 
 ## Canales/uploader reportados por YouTube
 
-- Ariel López: 94
+- Ariel López: 99
 - Experiencia Tech: 2
 - Meganoticias: 2
-- (sin dato): 1
 - CNN Chile: 1
 - Teletrece: 1
 - Turno: 1
@@ -152,3 +155,7 @@ El cruce combina mapeos curados y coincidencia conservadora. Los enlaces origina
 ## Política
 
 El inventario de YouTube complementa, pero no reemplaza, la fuente del medio. La prioridad sigue siendo: URL original del medio → video de la playlist propia → otro video exacto → copia institucional verificable.
+
+## Historial conservado (no observado en la playlist actual)
+
+- ID `9Nw_F5IfDGM`: registro anterior conservado sin confirmar nueva disponibilidad.
